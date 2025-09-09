@@ -1,0 +1,24 @@
+[ ACTION IDS
+	Project Name
+		The Forgotten Server
+
+	Version
+		1.0
+
+	License
+		GNU GPLv2
+
+	Forum
+		http://otland.net/
+]
+
+[ IDS
+	Depottile
+		100 + DepotID
+
+	Leveltile
+		1000 + Required Level
+
+	Leveldoor
+		1000 + Required Level
+]

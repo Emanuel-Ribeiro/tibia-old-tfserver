@@ -1,0 +1,26 @@
+[ CHANGELOG
+	Project Name
+		The Forgotten Server
+
+	Version
+		1.0
+
+	License
+		GNU GPLv2
+
+	Forum
+		http://otland.net/
+]
+
+[ File changes
+	D = Deleted.
+	M = Modified.
+	A = Added.
+
+	M The Forgotten Server.exe
+]
+
+[ Milestone
+	Fixed a bug where a player who died in PVP zone (with skill loss set to false) would be affected by the death penalty.
+	Fixed a bug with relational map storage being loaded or saved in wrong order.
+]
